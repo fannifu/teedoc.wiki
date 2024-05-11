@@ -1,1 +1,1 @@
-[Copyright © Sunshine Silicon Corporation](https:/www.sunsili.com)
+[Copyright © Sunshine Silicon Corporation](http:/www.sunsili.com)
